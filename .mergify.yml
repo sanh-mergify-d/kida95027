@@ -1,0 +1,10 @@
+merge_protections_settings:
+  auto_merge_conditions:
+    - author = @par95027
+merge_protections:
+  - name: always
+    if: true
+    success_conditions:
+      - base = main
+queue_rules:
+  - name: default
